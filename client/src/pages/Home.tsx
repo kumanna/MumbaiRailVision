@@ -6,33 +6,33 @@ export default function Home() {
   const features = [
     {
       icon: Train,
-      title: 'Modern Infrastructure',
-      description: 'State-of-the-art railway and metro infrastructure development using cutting-edge engineering solutions.',
-    },
-    {
-      icon: Zap,
-      title: 'Advanced Technology',
-      description: 'Integration of AI, IoT, and smart systems for enhanced operational efficiency and passenger experience.',
-    },
-    {
-      icon: Shield,
-      title: 'Safety First',
-      description: 'Comprehensive safety research and implementation of world-class security protocols.',
-    },
-    {
-      icon: Users,
-      title: 'Community Impact',
-      description: 'Improving connectivity and accessibility for millions of Mumbai commuters daily.',
-    },
-    {
-      icon: Target,
-      title: 'Sustainable Solutions',
-      description: 'Environmentally conscious designs promoting green transportation and reduced carbon footprint.',
+      title: 'AC Rolling Stock Integration',
+      description: 'Strategic deployment planning for air-conditioned rakes across Central and Western Railway zones in MMR.',
     },
     {
       icon: TrendingUp,
-      title: 'Research Excellence',
-      description: 'Pioneering research collaboration between academia and industry for innovative outcomes.',
+      title: 'Financial Sustainability',
+      description: 'Comprehensive framework for economic viability and long-term financial planning of suburban rail operations.',
+    },
+    {
+      icon: Target,
+      title: 'Service Planning',
+      description: 'Detailed 10-year horizon study of service delivery and operational optimization for suburban rail.',
+    },
+    {
+      icon: Users,
+      title: 'Multi-Modal Integration',
+      description: 'Analysis of suburban rail services in conjunction with other urban transport modes in MMR.',
+    },
+    {
+      icon: Zap,
+      title: 'Operational Efficiency',
+      description: 'Research-driven insights for enhanced suburban rail operations and service quality improvements.',
+    },
+    {
+      icon: Shield,
+      title: 'Stakeholder Engagement',
+      description: 'Collaborative approach involving Central Railways, Western Railways, MRVC, and other transport entities.',
     },
   ];
 
@@ -47,8 +47,9 @@ export default function Home() {
               About the Project
             </h2>
             <p className="text-lg md:text-xl text-muted-foreground max-w-3xl mx-auto">
-              A groundbreaking collaboration between IIT Bombay and Mumbai Railway Vikas Corporation (MRVC) 
-              to revolutionize Mumbai's suburban rail and metro systems through research, innovation, and technology.
+              In January 2025, MRVC and IIT Bombay signed a contract for a 2.5-year study examining financial and economic 
+              sustainability of suburban railway systems in the Mumbai Metropolitan Region. This comprehensive research will 
+              assess service planning, delivery optimization, and AC rolling stock deployment over a 10-year horizon.
             </p>
           </div>
 

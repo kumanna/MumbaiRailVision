@@ -10,43 +10,31 @@ export default function Updates() {
 
   const updates = [
     {
-      title: 'New Research Publication on Metro Safety Systems',
-      date: 'October 1, 2025',
-      category: 'Publication' as const,
-      description: 'Our team has published groundbreaking research on advanced safety mechanisms for metropolitan rail systems in the International Journal of Transportation.',
+      title: 'Consultative Workshop at Churchgate Station',
+      date: 'September 24, 2025',
+      category: 'Event' as const,
+      description: 'A consultative workshop will be held at Churchgate station building to present work done so far to stakeholders and gather suggestions for next steps. Contact: Mr. Ajhay Waghmare (88501 99744) or Madhu N. Belur (99874 66279) for exact time and venue.',
       image: infrastructureImage,
     },
     {
-      title: 'Phase 2 Infrastructure Completion',
-      date: 'September 15, 2025',
-      category: 'Milestone' as const,
-      description: 'Successfully completed the second phase of infrastructure development, including installation of smart sensors across 15 stations.',
+      title: 'Inception Workshop at IIT Bombay',
+      date: 'February 8, 2025',
+      category: 'Event' as const,
+      description: 'Attended by 40+ officials from Central Railways, Western Railways, MRVC, BEST, MMRDA, Mumbai Metro, and urban development departments. The workshop took stock of priorities across entities for integrated public transport planning.',
       image: cityImage,
     },
     {
-      title: 'Annual Conference on Urban Transportation',
-      date: 'September 5, 2025',
-      category: 'Event' as const,
-      description: 'Join us at the International Conference on Urban Rail Systems at IIT Bombay. Registration now open for industry professionals and researchers.',
-    },
-    {
-      title: 'Advanced Signaling System Implementation',
-      date: 'August 20, 2025',
+      title: 'MRVC-IIT Bombay Contract Signing',
+      date: 'January 2025',
       category: 'Milestone' as const,
-      description: 'Deployment of Communication-Based Train Control (CBTC) system on the Western Line, improving safety and reducing headway times.',
+      description: 'Mumbai Rail Vikas Corporation and IIT Bombay officially signed a 2.5-year study contract focusing on financial and economic sustainability of suburban railway systems in MMR.',
       image: metroImage,
     },
     {
-      title: 'Journal Article on Passenger Flow Optimization',
-      date: 'August 10, 2025',
-      category: 'Publication' as const,
-      description: 'Published comprehensive study on crowd management and passenger flow optimization during peak hours in Transportation Research Part C.',
-    },
-    {
-      title: 'Workshop on Sustainable Rail Technologies',
-      date: 'July 25, 2025',
-      category: 'Event' as const,
-      description: 'Two-day workshop featuring experts from around the world discussing renewable energy integration in railway systems.',
+      title: 'AC Rolling Stock Procurement Initiative',
+      date: 'January 2025',
+      category: 'Milestone' as const,
+      description: 'Procurement of air-conditioned rakes for Central and Western Railway zones is underway. Fleet deployment will be phased over several years to augment existing services.',
     },
   ];
 

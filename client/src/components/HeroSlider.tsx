@@ -8,18 +8,18 @@ import cityImage from '@assets/stock_images/city_skyline_urban_t_11b56412.jpg';
 const slides = [
   {
     image: metroImage,
-    title: 'Transforming Mumbai Metro',
-    subtitle: 'Advanced research in modern metro systems and passenger experience',
+    title: 'Financial & Economic Sustainability',
+    subtitle: 'A comprehensive 2.5-year study of suburban railway systems in Mumbai Metropolitan Region',
   },
   {
     image: infrastructureImage,
-    title: 'Infrastructure Innovation',
-    subtitle: 'Next-generation railway infrastructure and engineering solutions',
+    title: 'AC Rolling Stock Deployment',
+    subtitle: 'Strategic planning for air-conditioned rake services across Central and Western Railway zones',
   },
   {
     image: cityImage,
-    title: 'Urban Mobility Excellence',
-    subtitle: 'Connecting communities through sustainable transportation',
+    title: 'Integrated Urban Transport',
+    subtitle: 'Collaborative research between MRVC and IIT Bombay for sustainable mobility',
   },
 ];
 

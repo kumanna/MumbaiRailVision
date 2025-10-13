@@ -6,43 +6,43 @@ export default function Features() {
   const technicalFeatures = [
     {
       icon: Train,
-      title: 'Rolling Stock Analysis',
-      description: 'Advanced study of train dynamics, maintenance optimization, and fleet management systems.',
-    },
-    {
-      icon: Network,
-      title: 'Network Optimization',
-      description: 'Route planning, scheduling algorithms, and capacity enhancement solutions.',
-    },
-    {
-      icon: Cpu,
-      title: 'Smart Infrastructure',
-      description: 'IoT sensors, predictive maintenance, and real-time monitoring systems.',
-    },
-    {
-      icon: Users,
-      title: 'Passenger Flow Management',
-      description: 'Crowd analysis, station design optimization, and passenger comfort studies.',
+      title: 'AC Rolling Stock Deployment',
+      description: 'Comprehensive planning for procurement and integration of air-conditioned rakes in Central and Western Railway zones.',
     },
     {
       icon: BarChart3,
-      title: 'Data Analytics',
-      description: 'Big data processing, ridership patterns, and operational efficiency metrics.',
+      title: 'Financial Modeling',
+      description: 'Development of economic frameworks for long-term financial sustainability of suburban rail operations.',
     },
     {
-      icon: Leaf,
-      title: 'Sustainability Research',
-      description: 'Energy-efficient systems, renewable energy integration, and carbon reduction strategies.',
+      icon: Network,
+      title: 'Service Planning',
+      description: '10-year horizon analysis of service delivery patterns and operational strategies for suburban rail.',
     },
     {
-      icon: Clock,
-      title: 'Real-time Operations',
-      description: 'Live tracking systems, automated controls, and emergency response protocols.',
+      icon: Users,
+      title: 'Multi-Modal Coordination',
+      description: 'Integration analysis with BEST, Mumbai Metro, and other urban transport modes in MMR.',
     },
     {
       icon: MapPin,
-      title: 'Urban Integration',
-      description: 'Last-mile connectivity, multimodal transportation, and city-wide planning.',
+      title: 'Regional Coverage',
+      description: 'Study encompassing Mumbai, Navi Mumbai, and entire Mumbai Metropolitan Region operations.',
+    },
+    {
+      icon: Leaf,
+      title: 'Economic Sustainability',
+      description: 'Framework development for viable and sustainable suburban railway operations as urban transport mode.',
+    },
+    {
+      icon: Clock,
+      title: 'Phased Implementation',
+      description: 'Strategic timeline for gradual AC rake deployment and service augmentation over multiple years.',
+    },
+    {
+      icon: Cpu,
+      title: 'Stakeholder Analysis',
+      description: 'Collaborative research involving Central Railways, Western Railways, MRVC, MMRDA, and municipal entities.',
     },
   ];
 
@@ -66,35 +66,35 @@ export default function Features() {
 
         <Card className="border-l-4 border-l-accent">
           <CardHeader>
-            <CardTitle className="text-2xl md:text-3xl">Strategic Components</CardTitle>
+            <CardTitle className="text-2xl md:text-3xl">Study Components</CardTitle>
           </CardHeader>
           <CardContent className="space-y-6">
             <div>
-              <h3 className="font-semibold text-lg mb-2">Infrastructure Development</h3>
+              <h3 className="font-semibold text-lg mb-2">AC Rolling Stock Integration</h3>
               <p className="text-muted-foreground">
-                Design and implementation of modern railway stations, elevated corridors, underground metro lines, 
-                and integrated multimodal hubs.
+                Analysis of air-conditioned rake procurement timeline, fleet size projections, and phased service 
+                augmentation across Central and Western Railway operating zones over multiple years.
               </p>
             </div>
             <div>
-              <h3 className="font-semibold text-lg mb-2">Technology Integration</h3>
+              <h3 className="font-semibold text-lg mb-2">Financial Framework Development</h3>
               <p className="text-muted-foreground">
-                Deployment of Communication-Based Train Control (CBTC), Platform Screen Doors (PSD), 
-                Automatic Fare Collection (AFC), and passenger information systems.
+                Creation of comprehensive models for economic sustainability, revenue optimization, operational cost 
+                analysis, and long-term financial viability of suburban rail services.
               </p>
             </div>
             <div>
-              <h3 className="font-semibold text-lg mb-2">Safety & Security</h3>
+              <h3 className="font-semibold text-lg mb-2">Multi-Modal Transport Integration</h3>
               <p className="text-muted-foreground">
-                Implementation of CCTV surveillance, emergency evacuation systems, fire safety protocols, 
-                and advanced signaling systems.
+                Study of suburban rail coordination with BEST undertaking, Mumbai Metro, MMRDA projects, and 
+                other urban transport modes to create integrated mobility solutions for MMR.
               </p>
             </div>
             <div>
-              <h3 className="font-semibold text-lg mb-2">Operational Excellence</h3>
+              <h3 className="font-semibold text-lg mb-2">Stakeholder Collaboration</h3>
               <p className="text-muted-foreground">
-                Staff training programs, standard operating procedures, quality assurance frameworks, 
-                and continuous improvement initiatives.
+                Consultative approach involving Central Railways, Western Railways, MRVC, urban development 
+                departments, and municipal corporations across Mumbai, Navi Mumbai, and MMR region.
               </p>
             </div>
           </CardContent>

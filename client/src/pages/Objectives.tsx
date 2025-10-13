@@ -3,38 +3,38 @@ import { CheckCircle2, Target } from 'lucide-react';
 
 export default function Objectives() {
   const primaryObjectives = [
-    'Develop advanced solutions for improving operational efficiency of Mumbai suburban railway and metro systems',
-    'Conduct cutting-edge research in railway infrastructure, signaling, and passenger safety technologies',
-    'Create sustainable and environmentally friendly transportation solutions for urban mobility',
-    'Enhance passenger experience through technology integration and service quality improvements',
-    'Build capacity through knowledge transfer and skill development programs',
-    'Foster innovation through industry-academia collaboration and research partnerships',
+    'Develop a comprehensive framework for financial and economic sustainability of suburban railway systems in MMR',
+    'Assess detailed service planning and anticipated service delivery over a 10-year horizon',
+    'Analyze the integration of AC rolling stock (AC Rakes) across Central and Western Railway operating zones',
+    'Study multi-modal coordination between suburban rail and other urban transport modes in the region',
+    'Create economic models for long-term viability of suburban rail as a primary urban transport mode',
+    'Engage stakeholders across railways, metro, municipal bodies, and urban development departments',
   ];
 
   const expectedOutcomes = [
     {
-      title: 'Operational Efficiency',
-      description: 'Reduction in delays, improved punctuality, and optimized resource utilization',
+      title: 'Financial Sustainability Model',
+      description: 'Comprehensive framework ensuring long-term economic viability of suburban rail operations',
     },
     {
-      title: 'Passenger Satisfaction',
-      description: 'Enhanced comfort, safety, and convenience for millions of daily commuters',
+      title: 'AC Service Integration',
+      description: 'Strategic roadmap for phased deployment of air-conditioned rakes across railway zones',
     },
     {
-      title: 'Technological Advancement',
-      description: 'Implementation of world-class technologies and smart systems',
+      title: 'Multi-Modal Coordination',
+      description: 'Enhanced integration with BEST, Mumbai Metro, and other transport modes in MMR',
     },
     {
-      title: 'Research Publications',
-      description: 'High-impact research papers in international journals and conferences',
+      title: 'Stakeholder Alignment',
+      description: 'Collaborative framework involving railways, metro, municipal, and urban development bodies',
     },
     {
-      title: 'Knowledge Base',
-      description: 'Comprehensive documentation and best practices for railway systems',
+      title: 'Service Optimization',
+      description: '10-year service delivery plan with anticipated operational improvements',
     },
     {
-      title: 'Economic Impact',
-      description: 'Cost savings through optimization and improved service delivery',
+      title: 'Policy Recommendations',
+      description: 'Evidence-based guidelines for sustainable urban rail transport in metropolitan regions',
     },
   ];
 
@@ -88,11 +88,13 @@ export default function Objectives() {
         <Card className="mt-12 bg-primary/5">
           <CardContent className="pt-6">
             <div className="text-center">
-              <h3 className="text-2xl font-bold mb-4">Long-term Vision</h3>
+              <h3 className="text-2xl font-bold mb-4">Project Timeline & Vision</h3>
               <p className="text-lg text-muted-foreground max-w-4xl mx-auto">
-                To establish a world-class research and development framework that serves as a model for 
-                urban transportation systems globally, while directly improving the lives of millions of 
-                Mumbai residents through safer, more efficient, and sustainable rail and metro services.
+                This 2.5-year study, initiated in January 2025, aims to establish a robust framework for financial 
+                and economic sustainability of suburban railway operations in Mumbai Metropolitan Region. Over a 
+                10-year planning horizon, the research will guide the phased integration of AC rolling stock and 
+                multi-modal transport coordination, ensuring suburban rail remains a viable and sustainable mode of 
+                urban transport for millions of commuters.
               </p>
             </div>
           </CardContent>

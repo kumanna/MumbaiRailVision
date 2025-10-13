@@ -8,97 +8,118 @@ import member4 from '@assets/stock_images/professional_busines_1e8d9059.jpg';
 export default function Team() {
   const iitbTeam = [
     {
-      name: 'Dr. Rajesh Kumar',
-      role: 'Principal Investigator',
-      institution: 'IIT Bombay',
+      name: 'Prof. Narayan Rangaraj',
+      role: 'Project Investigator',
+      institution: 'Industrial Engg & Operations Research',
       image: member1,
-      email: 'rajesh@iitb.ac.in',
+      email: 'narayan.rangaraj@iitb.ac.in',
       linkedin: '#',
     },
     {
-      name: 'Dr. Priya Sharma',
-      role: 'Senior Researcher',
-      institution: 'IIT Bombay',
+      name: 'Prof. Tom V Mathew',
+      role: 'Project Investigator',
+      institution: 'Civil Engineering',
       image: member2,
-      email: 'priya@iitb.ac.in',
+      email: 'tom@iitb.ac.in',
       linkedin: '#',
     },
     {
-      name: 'Dr. Amit Patel',
-      role: 'Associate Professor',
-      institution: 'IIT Bombay',
+      name: 'Prof. Milind Sohoni',
+      role: 'Project Investigator',
+      institution: 'Computer Science & Engineering',
       image: member3,
-      email: 'amit@iitb.ac.in',
+      email: 'milind@iitb.ac.in',
       linkedin: '#',
     },
     {
-      name: 'Dr. Sneha Desai',
-      role: 'Research Scientist',
-      institution: 'IIT Bombay',
+      name: 'Prof. Madhu N. Belur',
+      role: 'Project Investigator',
+      institution: 'Electrical Engineering',
       image: member4,
-      email: 'sneha@iitb.ac.in',
+      email: 'belur@iitb.ac.in',
+      linkedin: '#',
+    },
+    {
+      name: 'Prof. Kumar Appaiah',
+      role: 'Project Investigator',
+      institution: 'Electrical Engineering',
+      email: 'kumar.appaiah@iitb.ac.in',
+      linkedin: '#',
+    },
+    {
+      name: 'Prof. Bharat Adsul',
+      role: 'Project Investigator',
+      institution: 'Computer Science & Engineering',
+      email: 'bharat@iitb.ac.in',
+      linkedin: '#',
+    },
+    {
+      name: 'Prof. Souvik Banerjee',
+      role: 'Project Investigator',
+      institution: 'Economics',
+      email: 'souvik@iitb.ac.in',
+      linkedin: '#',
+    },
+    {
+      name: 'Prof. Himanshu Burte',
+      role: 'Project Investigator',
+      institution: 'Center for Policy Studies',
+      email: 'himanshu@iitb.ac.in',
+      linkedin: '#',
+    },
+    {
+      name: 'Prof. Sangram Nirmale',
+      role: 'Project Investigator',
+      institution: 'Civil Engineering',
+      email: 'sangram@iitb.ac.in',
+      linkedin: '#',
+    },
+    {
+      name: 'Prof. Purushottam Kulkarni',
+      role: 'Project Investigator',
+      institution: 'Computer Science & Engineering',
+      email: 'puru@iitb.ac.in',
       linkedin: '#',
     },
   ];
 
   const mrvcTeam = [
     {
-      name: 'Shri Vikram Singh',
-      role: 'Project Director',
-      institution: 'MRVC',
-      email: 'vikram@mrvc.gov.in',
-      linkedin: '#',
-    },
-    {
-      name: 'Smt. Anita Rao',
-      role: 'Technical Head',
-      institution: 'MRVC',
-      email: 'anita@mrvc.gov.in',
-      linkedin: '#',
-    },
-    {
-      name: 'Shri Rahul Verma',
-      role: 'Operations Manager',
-      institution: 'MRVC',
-      email: 'rahul@mrvc.gov.in',
-      linkedin: '#',
-    },
-    {
-      name: 'Smt. Kavita Nair',
-      role: 'Safety Coordinator',
-      institution: 'MRVC',
-      email: 'kavita@mrvc.gov.in',
+      name: 'MRVC Project Team',
+      role: 'Project Sponsor',
+      institution: 'Mumbai Railway Vikas Corporation',
+      email: 'info@mrvc.gov.in',
       linkedin: '#',
     },
   ];
 
-  const researchers = [
+  const stakeholders = [
     {
-      name: 'Arjun Mehta',
-      role: 'PhD Scholar',
-      institution: 'IIT Bombay',
-      email: 'arjun@iitb.ac.in',
+      name: 'Central Railway',
+      role: 'Operating Zone Partner',
+      institution: 'Indian Railways',
+      email: 'contact@cr.indianrailways.gov.in',
       linkedin: '#',
     },
     {
-      name: 'Neha Gupta',
-      role: 'Research Associate',
-      institution: 'IIT Bombay',
-      email: 'neha@iitb.ac.in',
+      name: 'Western Railway',
+      role: 'Operating Zone Partner',
+      institution: 'Indian Railways',
+      email: 'contact@wr.indianrailways.gov.in',
       linkedin: '#',
     },
     {
-      name: 'Rohan Das',
-      role: 'Project Assistant',
-      institution: 'MRVC',
-      email: 'rohan@mrvc.gov.in',
+      name: 'BEST Undertaking',
+      role: 'Transport Coordination',
+      institution: 'Municipal Corporation',
+      email: 'info@bestundertaking.com',
       linkedin: '#',
     },
     {
-      name: 'Pooja Shah',
-      role: 'Technical Analyst',
-      institution: 'MRVC',
-      email: 'pooja@mrvc.gov.in',
+      name: 'Mumbai Metro',
+      role: 'Metro Coordination',
+      institution: 'MMRDA',
+      email: 'info@mumbai-metro.com',
       linkedin: '#',
     },
   ];
@@ -117,9 +138,9 @@ export default function Team() {
 
         <Tabs defaultValue="iitb" className="w-full">
           <TabsList className="grid w-full grid-cols-3 mb-12">
-            <TabsTrigger value="iitb" data-testid="tab-iitb">IIT Bombay Faculty</TabsTrigger>
-            <TabsTrigger value="mrvc" data-testid="tab-mrvc">MRVC Collaborators</TabsTrigger>
-            <TabsTrigger value="researchers" data-testid="tab-researchers">Researchers</TabsTrigger>
+            <TabsTrigger value="iitb" data-testid="tab-iitb">Project Investigators</TabsTrigger>
+            <TabsTrigger value="mrvc" data-testid="tab-mrvc">MRVC</TabsTrigger>
+            <TabsTrigger value="stakeholders" data-testid="tab-stakeholders">Stakeholders</TabsTrigger>
           </TabsList>
 
           <TabsContent value="iitb">
@@ -138,9 +159,9 @@ export default function Team() {
             </div>
           </TabsContent>
 
-          <TabsContent value="researchers">
+          <TabsContent value="stakeholders">
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-              {researchers.map((member) => (
+              {stakeholders.map((member) => (
                 <TeamMember key={member.name} {...member} />
               ))}
             </div>

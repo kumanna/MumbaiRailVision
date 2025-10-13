@@ -7,22 +7,22 @@ export default function Contact() {
     {
       icon: MapPin,
       title: 'Location',
-      details: ['IIT Bombay Campus', 'Powai, Mumbai - 400076', 'Maharashtra, India'],
+      details: ['Department of Industrial Engineering', 'and Operations Research (IEOR)', 'IIT Bombay, Powai, Mumbai - 400076'],
     },
     {
       icon: Phone,
       title: 'Phone',
-      details: ['+91 22 2576 7001', '+91 22 2576 7002'],
+      details: ['+91 99874 66279 (Prof. Madhu N. Belur)'],
     },
     {
       icon: Mail,
       title: 'Email',
-      details: ['info@mrvc-iitb.ac.in', 'support@mrvc-iitb.ac.in'],
+      details: ['mrvcproject@ee.iitb.ac.in', 'belur@iitb.ac.in', 'narayan.rangaraj@iitb.ac.in'],
     },
     {
       icon: Clock,
-      title: 'Office Hours',
-      details: ['Monday - Friday: 9:00 AM - 6:00 PM', 'Saturday: 9:00 AM - 1:00 PM'],
+      title: 'Contact Persons',
+      details: ['Prof. Narayan Rangaraj', 'Prof. Madhu N. Belur'],
     },
   ];
 
@@ -69,11 +69,12 @@ export default function Contact() {
 
             <Card className="bg-primary/5">
               <CardContent className="pt-6">
-                <h3 className="font-semibold mb-2">Collaboration Opportunities</h3>
+                <h3 className="font-semibold mb-2">Stakeholder Engagement</h3>
                 <p className="text-muted-foreground text-sm">
-                  We welcome collaborations with academic institutions, industry partners, and 
-                  government organizations. For partnership inquiries, please contact our project 
-                  coordinator at partnerships@mrvc-iitb.ac.in
+                  This project involves collaborative engagement with Central Railways, Western Railways, 
+                  MRVC, BEST undertaking, MMRDA, Mumbai Metro, and urban development departments across 
+                  Mumbai, Navi Mumbai, and the MMR region. For inquiries, please contact the project team 
+                  at mrvcproject@ee.iitb.ac.in
                 </p>
               </CardContent>
             </Card>
