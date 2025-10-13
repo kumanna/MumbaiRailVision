@@ -1,9 +1,9 @@
 import { useState, useEffect } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import metroImage from '@assets/stock_images/modern_metro_train_i_e3a6fd14.jpg';
-import infrastructureImage from '@assets/stock_images/railway_infrastructu_819eb778.jpg';
-import cityImage from '@assets/stock_images/city_skyline_urban_t_11b56412.jpg';
+import metroImage from '@assets/stock_images/mumbai_suburban_rail_a7e1fe37.jpg';
+import infrastructureImage from '@assets/stock_images/mumbai_railway_stati_9095a033.jpg';
+import cityImage from '@assets/stock_images/mumbai_local_train_c_059dbd30.jpg';
 
 const slides = [
   {
