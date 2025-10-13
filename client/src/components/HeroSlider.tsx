@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { Button } from '@/components/ui/button';
-import metroImage from '@assets/stock_images/mumbai_suburban_rail_a7e1fe37.jpg';
+import metroImage from '@assets/train_1760346343138.png';
 import infrastructureImage from '@assets/stock_images/mumbai_railway_stati_9095a033.jpg';
 import cityImage from '@assets/stock_images/mumbai_local_train_c_059dbd30.jpg';
 

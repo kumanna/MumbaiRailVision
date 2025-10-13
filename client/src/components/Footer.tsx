@@ -1,6 +1,8 @@
 import { Link } from 'wouter';
 import { Linkedin, Twitter, Instagram, Youtube } from 'lucide-react';
 import { Button } from '@/components/ui/button';
+import iitbLogo from '@assets/iitb logo_1760346343134.jpeg';
+import mrvcLogo from '@assets/MRVC logo_1760346343137.jpeg';
 
 export default function Footer() {
   const quickLinks = [
@@ -59,9 +61,9 @@ export default function Footer() {
 
           <div>
             <h3 className="font-semibold text-lg mb-4">Partners</h3>
-            <div className="space-y-2">
-              <div className="font-semibold text-primary">IIT Bombay</div>
-              <div className="font-semibold text-primary">MRVC</div>
+            <div className="flex items-center gap-4">
+              <img src={iitbLogo} alt="IIT Bombay" className="h-12 object-contain" />
+              <img src={mrvcLogo} alt="MRVC" className="h-12 object-contain" />
             </div>
           </div>
         </div>

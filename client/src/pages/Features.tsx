@@ -1,6 +1,7 @@
 import FeatureCard from '@/components/FeatureCard';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import { Train, Network, Cpu, Users, BarChart3, Leaf, Clock, MapPin } from 'lucide-react';
+import metroMap from '@assets/Mumbai-Metro-Route-Map_1760346343138.webp';
 
 export default function Features() {
   const technicalFeatures = [
@@ -96,6 +97,25 @@ export default function Features() {
                 Consultative approach involving Central Railways, Western Railways, MRVC, urban development 
                 departments, and municipal corporations across Mumbai, Navi Mumbai, and MMR region.
               </p>
+            </div>
+          </CardContent>
+        </Card>
+
+        <Card className="mt-8">
+          <CardHeader>
+            <CardTitle className="text-2xl md:text-3xl">Mumbai Metro and Railway Network</CardTitle>
+          </CardHeader>
+          <CardContent>
+            <p className="text-muted-foreground mb-6">
+              The study examines the integration of suburban railway services with Mumbai's expanding metro network, 
+              covering the entire Mumbai Metropolitan Region including Central Railway, Western Railway, and metro lines.
+            </p>
+            <div className="rounded-lg overflow-hidden border">
+              <img 
+                src={metroMap} 
+                alt="Mumbai Metro and Railway Network Map" 
+                className="w-full h-auto object-contain bg-white"
+              />
             </div>
           </CardContent>
         </Card>

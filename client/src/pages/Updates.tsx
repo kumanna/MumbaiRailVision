@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import UpdateCard from '@/components/UpdateCard';
 import { Tabs, TabsContent, TabsList, TabsTrigger } from '@/components/ui/tabs';
-import metroImage from '@assets/stock_images/mumbai_suburban_rail_f21c0ea1.jpg';
+import trainImage from '@assets/train_1760346343138.png';
 import infrastructureImage from '@assets/stock_images/mumbai_railway_stati_b819d145.jpg';
 import cityImage from '@assets/stock_images/mumbai_local_train_c_a30766e6.jpg';
 
@@ -28,7 +28,7 @@ export default function Updates() {
       date: 'January 2025',
       category: 'Milestone' as const,
       description: 'Mumbai Rail Vikas Corporation and IIT Bombay officially signed a 2.5-year study contract focusing on financial and economic sustainability of suburban railway systems in MMR.',
-      image: metroImage,
+      image: trainImage,
     },
     {
       title: 'AC Rolling Stock Procurement Initiative',
